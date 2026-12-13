@@ -1,19 +1,77 @@
+# 地区检测
+DOMAIN-SUFFIX, gspe1-ssl.ls.apple.com
 DOMAIN,gsp-ssl.ls.apple.com
 DOMAIN,gsp85-ssl.ls.apple.com
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,gspe21-ssl.ls.apple.com
 DOMAIN,gspe35-ssl.ls.apple.com
 DOMAIN,gspe79-ssl.ls.apple.com
-DOMAIN-SUFFIX,epdg.epc.mnc010.mcc234.pub.3gppnetwork.org
 
+
+
+
+# 🇬🇧 GB - United Kingdom Wi-Fi Calling Rules (11)
+# ============================================================
+
+# BTOP / EE / Virgin (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
+# EEESN (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc071.mcc234.pub.3gppnetwork.org
+# Lebara (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc087.mcc234.pub.3gppnetwork.org
+# Sky (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc057.mcc234.pub.3gppnetwork.org
+# Spusu (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc040.mcc234.pub.3gppnetwork.org
+# Sure (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc055.mcc234.pub.3gppnetwork.org
+# Tango (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc053.mcc234.pub.3gppnetwork.org
+# Telefonica (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc234.pub.3gppnetwork.org
+# Three (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc020.mcc234.pub.3gppnetwork.org
+# Virgin (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc038.mcc234.pub.3gppnetwork.org
+# Vodafone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org
+
+
+# 🇭🇰 HK - Hong Kong Wi-Fi Calling Rules (5)
+# ============================================================
+
+# 3 HK (1 rule)
+DOMAIN-SUFFIX,wlan.three.com.hk
+# CMHK (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc012.mcc454.pub.3gppnetwork.org
+# CSL / PCCW (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
+# CUHK (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc007.mcc454.pub.3gppnetwork.org
+# Smar Tone (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc006.mcc454.pub.3gppnetwork.org
 
 DOMAIN-SUFFIX,csl.prod.ondemandconnectivity.com
 DOMAIN-SUFFIX,hhk.prod.ondemandconnectivity.com
-DOMAIN-SUFFIX,epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
 DOMAIN-SUFFIX,ss.epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
 DOMAIN-SUFFIX,ss.epdg.epc.geo.mnc000.mcc454.pub.3gppnetwork.org
 
+
+
+# 🇩🇪 DE - Germany Wi-Fi Calling Rules (5)
+# ============================================================
+
+# 1&1 (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc023.mcc262.pub.3gppnetwork.org
+# Lebara (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc014.mcc262.pub.3gppnetwork.org
+# Telefonica (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org
+# Telekom (1 rule)
+DOMAIN-SUFFIX,epdg.epc.mnc001.mcc262.pub.3gppnetwork.org
+# Vodafone (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc262.pub.3gppnetwork.org
+
 
 
 
