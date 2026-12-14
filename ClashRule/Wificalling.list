@@ -73,7 +73,7 @@ DOMAIN-SUFFIX,epdg.epc.mnc003.mcc262.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.mnc001.mcc262.pub.3gppnetwork.org
 # Vodafone (1 rule)
 DOMAIN-SUFFIX,epdg.epc.mnc002.mcc262.pub.3gppnetwork.org
-
+DOMAIN-SUFFIX,fp-de-carrier-vodafone.rcs.telephony.goog
 
 
 
