@@ -43,4 +43,3 @@ DOMAIN-SUFFIX,pstatp.com
 #自建
 DOMAIN-SUFFIX,234345.xyz
 
-IP-CIDR,23.226.71.58/32,no-resolve
